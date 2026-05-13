@@ -34,66 +34,71 @@ export default function LossCorporateWebsite() {
   ];
 
   const activities = [
-    {
-      title: 'TECHNOLOGIE & SÉCURITÉ',
-      desc: 'Protection numérique et physique des systèmes, véhicules et domiciles.',
-      items: [
-        'Sécurité informatique (réseaux, données, systèmes)',
-        'Sécurité automobile (GPS, tracking, anti-vol)',
-        'Sécurité domicile (caméras, alarmes, surveillance)'
-      ]
-    },
-    {
-      title: 'BTP & IMMOBILIER',
-      desc: 'Construction, rénovation et gestion immobilière complète.',
-      items: [
-        'Rénovation et modernisation de bâtiments',
-        'Design intérieur et aménagement',
-        'Achat et vente de matériels BTP',
-        'Mise en relation avec experts qualifiés'
-      ]
-    },
-    {
-      title: 'TRANSPORT & LOGISTIQUE',
-      desc: 'Gestion de transport et optimisation des déplacements.',
-      items: [
-        'Transport de personnel et marchandises',
-        'Location de véhicules',
-        'Gestion de flotte automobile',
-        'Import / Export international'
-      ]
-    },
-    {
-      title: 'COMMUNICATION & DIGITAL',
-      desc: 'Développement de l’image et visibilité des entreprises.',
-      items: [
-        'Marketing et publicité',
-        'Création de sites internet',
-        'Branding et design graphique',
-        'Couverture médiatique et événements'
-      ]
-    },
-    {
-      title: 'GESTION DE PROJET & FORMATION',
-      desc: 'Accompagnement stratégique et formation professionnelle.',
-      items: [
-        'Rédaction de projets et business plan',
-        'Analyse et planification de projets',
-        'Suivi et gestion de projets',
-        'Formations: entrepreneuriat, gestion, sécurité routière'
-      ]
-    }
-  ];
+  {
+    title: 'TECHNOLOGIE & SÉCURITÉ',
+    desc: 'Protection numérique et physique des systèmes, véhicules et domiciles.',
+    image: '/activities/security.jpg',
+    items: [
+      'Sécurité informatique (réseaux, données, systèmes)',
+      'Sécurité automobile (GPS, tracking, anti-vol)',
+      'Sécurité domicile (caméras, alarmes, surveillance)'
+    ]
+  },
+  {
+    title: 'BTP & IMMOBILIER',
+    desc: 'Construction, rénovation et gestion immobilière complète.',
+    image: '/activities/btp.jpg',
+    items: [
+      'Rénovation et modernisation de bâtiments',
+      'Design intérieur et aménagement',
+      'Achat et vente de matériels BTP',
+      'Mise en relation avec experts qualifiés'
+    ]
+  },
+  {
+    title: 'TRANSPORT & LOGISTIQUE',
+    desc: 'Gestion de transport et optimisation des déplacements.',
+    image: '/activities/logistique.jpg',
+    items: [
+      'Transport de personnel et marchandises',
+      'Location de véhicules',
+      'Gestion de flotte automobile',
+      'Import / Export international'
+    ]
+  },
+  {
+    title: 'COMMUNICATION & DIGITAL',
+    desc: 'Développement de l’image et visibilité des entreprises.',
+    image: '/activities/digital.jpg',
+    items: [
+      'Marketing et publicité',
+      'Création de sites internet',
+      'Branding et design graphique',
+      'Couverture médiatique et événements'
+    ]
+  },
+  {
+    title: 'GESTION DE PROJET & FORMATION',
+    desc: 'Accompagnement stratégique et formation professionnelle.',
+    image: '/activities/formation.jpg',
+    items: [
+      'Rédaction de projets et business plan',
+      'Analyse et planification de projets',
+      'Suivi et gestion de projets',
+      'Formations: entrepreneuriat, gestion, sécurité routière'
+    ]
+  }
+];
 
   return (
     <div className="min-h-screen bg-black text-yellow-500 font-sans scroll-smooth overflow-hidden">
 
       {/* NAVBAR */}
-      <header className="sticky top-0 z-50 bg-yellow/20 backdrop-blur-xl border-b border-slate-200 shadow-sm">
+      <header className="sticky top-0 z-50 bg-yellow/20 backdrop-blur-xl border-b border-slate-800 shadow-sm">
         <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
 
           <motion.div
-            initial={{ opacity: 0, x: -30 }}
+            initial={{ opacity: 0, x: -40 }}
             animate={{ opacity: 1, x: 0 }}
             className="flex items-center gap-3"
           >
@@ -104,7 +109,7 @@ export default function LossCorporateWebsite() {
             />
 
             <div>
-              <h1 className="text-2xl font-black tracking-wide text-yellow gold-900">
+              <h1 className="text-2xl font-black tracking-wide text-yellow gold-1500">
                 LOSS <span className="text-orange-500">CORPORATE</span>
               </h1>
 
@@ -114,20 +119,20 @@ export default function LossCorporateWebsite() {
             </div>
           </motion.div>
 
-          <nav className="hidden md:flex items-center gap-8 text-sm font-semibold text-whaite-700">
-            <a href="#services" className="hover:text-orange-500 transition">
+          <nav className="hidden md:flex items-center gap-12 text-sm font-semibold text-whaite-900">
+            <a href="#services" className="hover:text-orange-800 transition">
               Services
             </a>
 
-            <a href="#activities" className="hover:text-white-500 transition">
+            <a href="#activities" className="hover:text-white-800 transition">
               Activités
             </a>
 
-            <a href="#team" className="hover:text-orange-500 transition">
+            <a href="#team" className="hover:text-orange-800 transition">
               Équipe
             </a>
 
-            <a href="#contact" className="hover:text-orange-500 transition">
+            <a href="#contact" className="hover:text-orange-800 transition">
               Contact
             </a>
           </nav>
@@ -142,9 +147,9 @@ export default function LossCorporateWebsite() {
       </header>
 
       {/* HERO */}
-      <section className="relative bg-gradient-to-r from-slate-950 via-blue-950 to-orange-500 text-white">
+      <section className="relative bg-gradient-to-r from-slate-950 via-blue-950 to-orange-600 text-white">
 
-        <div className="absolute inset-0 opacity-20 bg-[url('/grid.svg')]"></div>
+        <div className="absolute inset-0 opacity-2500 mix-blend-soft-light bg-[url('/grid.jpeg')]"></div>
 
         <div className="max-w-7xl mx-auto px-6 py-28 grid md:grid-cols-2 gap-10 items-center relative z-10">
 
@@ -287,26 +292,40 @@ export default function LossCorporateWebsite() {
           <div className="grid md:grid-cols-2 gap-8">
 
             {activities.map((a, i) => (
-              <motion.div
-                key={i}
-                whileHover={{ scale: 1.02 }}
-                className="bg-white p-8 rounded-3xl shadow-xl border"
-              >
-                <h3 className="text-2xl font-bold mb-3">
-                  {a.title}
-                </h3>
+  <motion.div
+    key={i}
+    whileHover={{ scale: 1.02 }}
+    className="bg-white rounded-3xl shadow-xl border overflow-hidden"
+  >
 
-                <p className="mb-4 text-slate-600">
-                  {a.desc}
-                </p>
+    {/* IMAGE (nouveau ajout) */}
+    <img
+      src={a.image}
+      alt={a.title}
+      className="w-full h-60 object-cover"
+    />
 
-                <ul className="list-disc pl-5 text-slate-700 space-y-2">
-                  {a.items.map((it, j) => (
-                    <li key={j}>{it}</li>
-                  ))}
-                </ul>
-              </motion.div>
-            ))}
+    {/* CONTENU */}
+    <div className="p-8">
+
+      <h3 className="text-2xl font-bold mb-3">
+        {a.title}
+      </h3>
+
+      <p className="mb-4 text-slate-600">
+        {a.desc}
+      </p>
+
+      <ul className="list-disc pl-5 text-slate-700 space-y-2">
+        {a.items.map((it, j) => (
+          <li key={j}>{it}</li>
+        ))}
+      </ul>
+
+    </div>
+
+  </motion.div>
+))}
 
           </div>
         </div>
